@@ -1,0 +1,3 @@
+Nowa funkcja w gałęzi rozwoj.
+Ten plik został dodany na osobnej gałęzi, aby przetestować tworzenie Pull Requestów.
+Po recenzji zmiany mogą zostać scalone do gałęzi głównej master.
