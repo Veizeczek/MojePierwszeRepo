@@ -1,3 +1,4 @@
 Witaj w repozytorium MojePierwszeRepo!
 To jest prosty plik tekstowy utworzony w ramach ćwiczenia z podstaw Git i GitHub.
 Uczymy się tutaj tworzenia gałęzi, zatwierdzania zmian oraz tworzenia Pull Requestów.
+Poprawka 1: Dodano brakującą informację o pracy zespołowej i recenzji kodu.
