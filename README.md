@@ -17,3 +17,7 @@ Repozytorium ćwiczeniowe przygotowane w celu zapoznania się z podstawowymi fun
    git branch -a
    git log --oneline --graph --all
    ```
+
+## Poprawka 2: Zgłaszanie błędów i Pull Requesty
+
+Każdą zmianę rozwijamy na osobnej gałęzi (np. `rozwoj`, `dousuniecia`), a następnie zgłaszamy przez Pull Request do `master`.
